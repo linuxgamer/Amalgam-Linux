@@ -15,10 +15,9 @@
   [![PDB Freetype](.github/assets/pdb.svg)](https://nightly.link/linuxgamer/Amalgam-Linux/workflows/msbuild/master/Amalgamx64ReleaseFreetypePDB.zip)
   [![Freetype AVX2](.github/assets/freetype_avx2.svg)](https://nightly.link/linuxgamer/Amalgam-Linux/workflows/msbuild/master/Amalgamx64ReleaseFreetypeAVX2.zip)
   [![PDB Freetype AVX2](.github/assets/pdb.svg)](https://nightly.link/linuxgamer/Amalgam-Linux/workflows/msbuild/master/Amalgamx64ReleaseFreetypeAVX2PDB.zip)
+
+<sub>btw other hacks like [unibox](gitlab.com/jamesfunction/unibox) work too, use them instead if this hack breaks</sub>
 </div>
 
 ## If you have problems:
 Make an issue [here](https://github.com/linuxgamer/Amalgam-Linux/issues).
-
-## If you like pasting:
-Check out other [branches](https://github.com/linuxgamer/Amalgam-Linux/branches)! there is source code of some movement cheats, so you might find something intresting.
