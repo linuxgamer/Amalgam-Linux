@@ -150,6 +150,9 @@ static BOOL CALLBACK EnumWindow(HWND hWindow, LPARAM lParam)
 	if (dwProcessID != s_dwProcessID)
 		return TRUE;
 
+	if (!IsWindowVisible(hWindow) || !IsWindowEnabled(hWindow) || GetWindow(hWindow, GW_OWNER))
+		return TRUE;
+
 	*reinterpret_cast<HWND*>(lParam) = hWindow;
 	return FALSE;
 }
